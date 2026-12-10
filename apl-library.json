@@ -1,0 +1,20 @@
+{
+  "name": "brotli",
+  "package": "brotli",
+  "version": "1.0.0",
+  "title": "مكتبة brotli للغة APL",
+  "description": "مكتبة brotli للغة APL. كلمات عربية للغة APL تلف حزمة brotli.",
+  "entry": "brotli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "brotli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brotli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brotli"
+}
