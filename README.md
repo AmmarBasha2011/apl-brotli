@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة brotli للغة APL
 
 مكتبة brotli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `brotli`.
